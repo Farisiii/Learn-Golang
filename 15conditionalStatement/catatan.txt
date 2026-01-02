@@ -1,0 +1,3 @@
+di go adanya if, else if, dan else yah
+
+tidak ada yang namanya elif
